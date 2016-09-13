@@ -1,2 +1,2 @@
 Welcome to the Siri-Garage wiki!
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/RG860"><a href="//imgur.com/RG860">Siri Garage PCB</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+http://imgur.com/gallery/RG860
